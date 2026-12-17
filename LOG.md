@@ -26,7 +26,7 @@
     → Rp/R* ≈ sqrt(0.00414) ≈ 0.064 (Kreidberg+2019 Spitzer: 0.0641 ± 0.0003).
       My calculated radius ratio is tight to published report, worth noting.
   - No mask, 31-cadence window: depth 0.080 %
-    → filter erased ~80% of the transit; radius would come out ~44% too small
+    → filter erased ~80% of the transit; radius would come out ~44% of its true value (~56% too small)
   - Lesson: always mask transits and use a window much longer than the
     transit (~31 min ≈ 15 cadences). Check the trend by eye.
 - T0 from binned fold: 1325.26519 BTJD
