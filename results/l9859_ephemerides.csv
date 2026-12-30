@@ -1,0 +1,28 @@
+pl_name,default_flag,pl_refname,pl_orbper,pl_orbpererr1,pl_tranmid,pl_tranmiderr1,pl_trandur,pl_imppar,ref
+L 98-59 b,0,<a refstr=KOSTOV_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158...32K/abstract target=ref>Kostov et al. 2019</a>,2.25314,2e-05,2458366.1701,0.0006,1.02,0.36,Kostov et al. 2019
+L 98-59 c,0,<a refstr=KOSTOV_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158...32K/abstract target=ref>Kostov et al. 2019</a>,3.690621,1.3e-05,2458367.2755,0.0004,1.24,0.29,Kostov et al. 2019
+L 98-59 c,0,<a refstr=EXOFOP href=https://exofop.ipac.caltech.edu/tess/view_toi.php target=ref>ExoFOP</a>,3.6906758578,1.008e-06,2460688.70837,0.00038008,1.107,,ExoFOP
+L 98-59 d,0,<a refstr=KOSTOV_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019AJ....158...32K/abstract target=ref>Kostov et al. 2019</a>,7.45086,4e-05,2458362.7375,0.0007,0.91,0.89,Kostov et al. 2019
+L 98-59 b,0,<a refstr=EXOFOP href=https://exofop.ipac.caltech.edu/tess/view_toi.php target=ref>ExoFOP</a>,2.25310616175,1.98691e-06,2458354.907237,0.00023327,0.9939837,,ExoFOP
+L 98-59 d,0,<a refstr=EXOFOP href=https://exofop.ipac.caltech.edu/tess/view_toi.php target=ref>ExoFOP</a>,7.4507305,3.2e-06,2460039.154503,0.0004444,0.475,,ExoFOP
+L 98-59 b,0,<a refstr=CLOUTIER_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019A&A...629A.111C/abstract target=ref>Cloutier et al. 2019</a>,2.2531,0.0004,2458366.1708,0.0001,,,Cloutier et al. 2019
+L 98-59 c,0,<a refstr=CLOUTIER_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019A&A...629A.111C/abstract target=ref>Cloutier et al. 2019</a>,3.6904,0.0003,2458367.2752,0.0006,,,Cloutier et al. 2019
+L 98-59 d,0,<a refstr=CLOUTIER_ET_AL__2019 href=https://ui.adsabs.harvard.edu/abs/2019A&A...629A.111C/abstract target=ref>Cloutier et al. 2019</a>,7.4512,0.0007,2458362.7376,0.0009,,,Cloutier et al. 2019
+L 98-59 b,0,<a refstr=DEMANGEON_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...653A..41D/abstract target=ref>Demangeon et al. 2021</a>,2.2531136,1.2e-06,2458366.17067,0.00036,0.992,0.53,Demangeon et al. 2021
+L 98-59 c,0,<a refstr=DEMANGEON_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...653A..41D/abstract target=ref>Demangeon et al. 2021</a>,3.6906777,1.6e-06,2458367.27375,0.00013,1.346,0.601,Demangeon et al. 2021
+L 98-59 d,0,<a refstr=DEMANGEON_ET_AL__2021 href=https://ui.adsabs.harvard.edu/abs/2021A&A...653A..41D/abstract target=ref>Demangeon et al. 2021</a>,7.4507245,8.1e-06,2458362.73974,0.00031,0.84,0.922,Demangeon et al. 2021
+L 98-59 b,0,<a refstr=SCHWARZ_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026AN....34770059S/abstract target=ref>Schwarz et al. 2026</a>,2.25311419,1.7e-07,2458354.90515,0.00012,0.9569,0.526,Schwarz et al. 2026
+L 98-59 c,0,<a refstr=SCHWARZ_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026AN....34770059S/abstract target=ref>Schwarz et al. 2026</a>,3.69057404,4e-07,2458356.20136,0.00013,1.18,0.458,Schwarz et al. 2026
+L 98-59 d,0,<a refstr=SCHWARZ_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026AN....34770059S/abstract target=ref>Schwarz et al. 2026</a>,7.4507313,1.5e-06,2458355.28903,0.00022,0.6226,0.924,Schwarz et al. 2026
+L 98-59 e,0,<a refstr=SCHWARZ_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026AN....34770059S/abstract target=ref>Schwarz et al. 2026</a>,12.813,0.017,2458349.0,1.0,,,Schwarz et al. 2026
+L 98-59 f,0,<a refstr=SCHWARZ_ET_AL_2026 href=https://ui.adsabs.harvard.edu/abs/2026AN....34770059S/abstract target=ref>Schwarz et al. 2026</a>,23.069,0.081,2458344.5,1.4,,,Schwarz et al. 2026
+L 98-59 b,0,<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>,2.2531154,1.7e-06,2458828.05812,0.00024,,,Kokori et al. 2023
+L 98-59 c,0,<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>,3.6906716,1.5e-06,2458902.42094,0.00014,,,Kokori et al. 2023
+L 98-59 d,0,<a refstr=KOKORI_ET_AL__2023 href=https://ui.adsabs.harvard.edu/abs/2023ApJS..265....4K/abstract target=ref>Kokori et al. 2023</a>,7.450737,5.4e-06,2458847.03715,0.00025,,,Kokori et al. 2023
+L 98-59 c,0,<a refstr=LUQUE__AMP__PALL_EACUTE__2022 href=https://ui.adsabs.harvard.edu/abs/2022Sci...377.1211L/abstract target=ref>Luque &amp; Pall&eacute; 2022</a>,3.6906745,2.5e-06,2458367.2738,0.00025,,0.43,Luque &amp; Pall&eacute; 2022
+L 98-59 d,0,<a refstr=LUQUE__AMP__PALL_EACUTE__2022 href=https://ui.adsabs.harvard.edu/abs/2022Sci...377.1211L/abstract target=ref>Luque &amp; Pall&eacute; 2022</a>,7.450729,6e-06,2458362.7398,0.00035,,0.91,Luque &amp; Pall&eacute; 2022
+L 98-59 b,1,<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>,2.253114,4e-07,2458366.17056,0.00024,1.01,0.51,Cadieux et al. 2025
+L 98-59 c,1,<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>,3.6906764,4e-07,2458367.27303,0.00015,1.28,0.41,Cadieux et al. 2025
+L 98-59 d,1,<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>,7.450729,2e-06,2458362.74002,0.00025,0.84,0.921,Cadieux et al. 2025
+L 98-59 e,1,<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>,12.8278,0.0018,2458438.48,0.15,,,Cadieux et al. 2025
+L 98-59 f,1,<a refstr=CADIEUX_ET_AL_2025 href=https://ui.adsabs.harvard.edu/abs/2025AJ....170..154C/abstract target=ref>Cadieux et al. 2025</a>,23.064,0.055,2458437.84,0.75,,,Cadieux et al. 2025
